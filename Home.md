@@ -1,1 +1,1 @@
-Welcome to the JQTools wiki!
+# Welcome to the JQTools wiki!
